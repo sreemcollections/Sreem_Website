@@ -34,36 +34,36 @@ export interface FetchProductsOptions {
 
 export async function fetchProducts(options: FetchProductsOptions = {}): Promise<Product[]> {
   try {
-    let query = `*[_type == "product"`;
-    const filters = [];
+    const conditions = ['_type == "product"'];
+    const params: Record<string, any> = {};
 
     if (options.category) {
-      filters.push(`category == "${options.category}"`);
+      conditions.push('category == $category');
+      params.category = options.category;
     }
 
     if (options.collection) {
-      filters.push(`collection == "${options.collection}"`);
+      conditions.push('collection == $collection');
+      params.collection = options.collection;
     }
 
     if (options.featured !== undefined) {
-      filters.push(`featured == ${options.featured}`);
+      conditions.push('featured == $featured');
+      params.featured = options.featured;
     }
 
     if (options.inStock !== undefined) {
-      filters.push(`inStock == ${options.inStock}`);
+      conditions.push('inStock == $inStock');
+      params.inStock = options.inStock;
     }
 
-    if (filters.length > 0) {
-      query += ` && ${filters.join(' && ')}`;
-    }
-
-    query += `] | order(_createdAt desc)`;
+    let query = `*[${conditions.join(' && ')}] | order(_createdAt desc)`;
 
     if (options.limit) {
       query += `[0...${options.limit}]`;
     }
 
-    const products = await sanityClient.fetch(query);
+    const products = await sanityClient.fetch(query, params);
     return products || [];
   } catch (error) {
     return [];

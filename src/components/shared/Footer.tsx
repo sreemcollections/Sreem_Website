@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Mail, Phone, MapPin } from 'lucide-react';
+import { Mail, MapPin } from 'lucide-react';
 
 export const Footer = () => {
   return (
@@ -42,12 +42,8 @@ export const Footer = () => {
             <h3 className="font-semibold text-foreground">Contact Us</h3>
             <div className="space-y-2 text-sm text-muted-foreground">
               <div className="flex items-center space-x-2">
-                <Phone className="h-4 w-4" />
-                <span>+91 98765 43210</span>
-              </div>
-              <div className="flex items-center space-x-2">
                 <Mail className="h-4 w-4" />
-                <span>hello@Sreem.com</span>
+                <span>sreemcollectionsindia@gmail.com</span>
               </div>
               <div className="flex items-center space-x-2">
                 <MapPin className="h-4 w-4" />
@@ -60,11 +56,6 @@ export const Footer = () => {
         {/* Bottom Bar */}
         <div className="border-t mt-8 pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-muted-foreground">
           <p>&copy; 2024 Sreem. All rights reserved.</p>
-          <div className="flex space-x-6 mt-4 md:mt-0">
-            <Link to="/privacy" className="hover:text-primary transition-colors">Privacy Policy</Link>
-            <Link to="/terms" className="hover:text-primary transition-colors">Terms of Service</Link>
-            <Link to="/gst" className="hover:text-primary transition-colors">GST Policy</Link>
-          </div>
         </div>
       </div>
     </footer>

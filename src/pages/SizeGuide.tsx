@@ -333,7 +333,7 @@ export default function SizeGuide() {
                 Still confused about sizing? Our customer support team is here to help you find the perfect fit!
               </p>
               <div className="space-y-2">
-                <p className="text-foreground/90"><strong>📧 Email:</strong> support@sreem.com</p>
+                <p className="text-foreground/90"><strong>📧 Email:</strong> sreemcollectionsindia@gmail.com</p>
                 <p className="text-foreground/90"><strong>📞 Phone:</strong> +91-XXXX-XXXXXX</p>
                 <p className="text-foreground/90"><strong>💬 WhatsApp:</strong> +91-XXXX-XXXXXX (Send your measurements for personalized assistance)</p>
                 <p className="text-foreground/90"><strong>⏰ Hours:</strong> Monday-Saturday, 10:00 AM - 6:00 PM IST</p>

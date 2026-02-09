@@ -11,14 +11,17 @@ import Jewelry from "./pages/Jewelry";
 import JewelryCollections from "./pages/JewelryCollections";
 import ProductDetail from "./pages/ProductDetail";
 import SilverRedirect from "./pages/SilverRedirect";
-import PrivacyPolicy from "./pages/PrivacyPolicy";
-import TermsOfService from "./pages/TermsOfService";
-import GSTPolicy from "./pages/GSTPolicy";
 import HelpFAQ from "./pages/HelpFAQ";
 import ReturnsExchange from "./pages/ReturnsExchange";
 import CareGuide from "./pages/CareGuide";
 import SizeGuide from "./pages/SizeGuide";
 import NotFound from "./pages/NotFound";
+
+// Admin Pages
+import AdminLogin from "./pages/admin/AdminLogin";
+import AdminLayout from "./pages/admin/AdminLayout";
+import AdminDashboard from "./pages/admin/AdminDashboard";
+import AdminProductForm from "./pages/admin/AdminProductForm";
 
 const App = () => (
   <TooltipProvider>
@@ -41,9 +44,14 @@ const App = () => (
           <Route path="returns" element={<ReturnsExchange />} />
           <Route path="care-guide" element={<CareGuide />} />
           <Route path="size-guide" element={<SizeGuide />} />
-          <Route path="privacy" element={<PrivacyPolicy />} />
-          <Route path="terms" element={<TermsOfService />} />
-          <Route path="gst" element={<GSTPolicy />} />
+        </Route>
+
+        {/* Admin Routes — obscured path */}
+        <Route path="/sreem-manage-9x2k/login" element={<AdminLogin />} />
+        <Route path="/sreem-manage-9x2k" element={<AdminLayout />}>
+          <Route index element={<AdminDashboard />} />
+          <Route path="products/new" element={<AdminProductForm />} />
+          <Route path="products/:id/edit" element={<AdminProductForm />} />
         </Route>
 
         {/* Catch-all route */}

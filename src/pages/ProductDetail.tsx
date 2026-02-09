@@ -114,7 +114,6 @@ export default function ProductDetail() {
   const discount = product.originalPrice 
     ? Math.round(((product.originalPrice - product.price) / product.originalPrice) * 100)
     : 0;
-  const gstAmount = Math.round(product.price * 0.05); // 5% GST
   const totalPrice = product.price;
 
   // Handle swipe gestures for mobile with improved smoothness
@@ -241,7 +240,7 @@ export default function ProductDetail() {
     
     // Your business WhatsApp number (replace with actual number)
     // Format: country code + number (no + sign, no spaces, no dashes)
-    const businessWhatsAppNumber = '917995963919'; // Replace with your actual WhatsApp number
+    const businessWhatsAppNumber = '919618219777'; // Replace with your actual WhatsApp number
     
     const shareUrl = getShareUrl();
     

@@ -14,7 +14,7 @@ export default function ReturnsExchange() {
             For current purchases, please contact us directly to discuss return/exchange terms.
           </p>
           <div className="space-y-1 text-sm">
-            <p className="text-foreground/90"><strong>📧 Email:</strong> support@sreem.com</p>
+            <p className="text-foreground/90"><strong>📧 Email:</strong> sreemcollectionsindia@gmail.com</p>
             <p className="text-foreground/90"><strong>📞 Phone:</strong> +91-XXXX-XXXXXX</p>
             <p className="text-foreground/90"><strong>💬 WhatsApp:</strong> +91-XXXX-XXXXXX</p>
             <p className="text-foreground/90"><strong>⏰ Hours:</strong> Monday-Saturday, 10:00 AM - 6:00 PM IST</p>
@@ -80,7 +80,7 @@ export default function ReturnsExchange() {
               <h3 className="text-lg font-semibold text-foreground mb-3">Step-by-Step Process:</h3>
               <ol className="list-decimal pl-6 space-y-3 text-foreground/90">
                 <li>
-                  <strong>Contact Us:</strong> Email us at returns@sreem.com or call +91-XXXX-XXXXXX within 7 days of delivery. 
+                  <strong>Contact Us:</strong> Email us at sreemcollectionsindia@gmail.com within 7 days of delivery. 
                   Provide your order number, reason for return/exchange, and product details.
                 </li>
                 <li>
@@ -202,7 +202,7 @@ export default function ReturnsExchange() {
               <li>Do not accept the delivery if outer packaging is visibly damaged</li>
               <li>Record an unboxing video for your protection</li>
               <li>Report damage within 48 hours of delivery with photos/video</li>
-              <li>Email evidence to support@sreem.com with your order number</li>
+              <li>Email evidence to sreemcollectionsindia@gmail.com with your order number</li>
             </ul>
 
             <h3 className="text-xl font-semibold text-foreground mt-4 mb-2">7.2 Resolution</h3>
@@ -219,7 +219,7 @@ export default function ReturnsExchange() {
           <section>
             <h2 className="text-2xl font-semibold text-primary mb-3">8. Wrong Item Delivered</h2>
             <p className="text-foreground/90 leading-relaxed">
-              If you receive an incorrect item, contact us immediately at support@sreem.com with order details and product photos. 
+              If you receive an incorrect item, contact us immediately at sreemcollectionsindia@gmail.com with order details and product photos. 
               We'll arrange free pickup and send the correct item at no additional cost. You may also choose a full refund.
             </p>
           </section>
@@ -230,7 +230,7 @@ export default function ReturnsExchange() {
             <h3 className="text-xl font-semibold text-foreground mt-4 mb-2">9.1 Before Shipment</h3>
             <p className="text-foreground/90 leading-relaxed">
               You can cancel your order within 2 hours of placement at no charge. After 2 hours, cancellation may incur 
-              a processing fee of ₹100-₹200. Email cancellation@sreem.com with your order number.
+              a processing fee of ₹100-₹200. Email sreemcollectionsindia@gmail.com with your order number.
             </p>
 
             <h3 className="text-xl font-semibold text-foreground mt-4 mb-2">9.2 After Shipment</h3>
@@ -265,7 +265,7 @@ export default function ReturnsExchange() {
                 Have questions about returns or exchanges? Our dedicated returns team is here to assist you.
               </p>
               <div className="space-y-2">
-                <p className="text-foreground/90"><strong>📧 Email:</strong> returns@sreem.com</p>
+                <p className="text-foreground/90"><strong>📧 Email:</strong> sreemcollectionsindia@gmail.com</p>
                 <p className="text-foreground/90"><strong>📞 Phone:</strong> +91-XXXX-XXXXXX</p>
                 <p className="text-foreground/90"><strong>💬 WhatsApp:</strong> +91-XXXX-XXXXXX</p>
                 <p className="text-foreground/90"><strong>⏰ Hours:</strong> Monday-Saturday, 10:00 AM - 6:00 PM IST</p>

@@ -104,10 +104,6 @@ export default function Cart() {
                   <span>Shipping</span>
                   <span>Free</span>
                 </div>
-                <div className="flex justify-between text-sm text-muted-foreground">
-                  <span>GST (included)</span>
-                  <span>₹{Math.round(getTotalPrice() * 0.18).toLocaleString()}</span>
-                </div>
               </div>
               
               <Separator className="mb-4" />

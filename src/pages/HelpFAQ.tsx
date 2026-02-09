@@ -11,7 +11,7 @@ export default function HelpFAQ() {
           <p className="text-foreground/90 leading-relaxed mb-4">
             Sreem is a digital catalog showcasing our exquisite collection of handcrafted sarees and jewelry. 
             Browse our curated collections, explore product details, and discover the artistry behind each piece. 
-            For inquiries and purchases, please contact us directly @email.
+            For inquiries and purchases, please contact us directly at sreemcollectionsindia@gmail.com.
           </p>
 
         </div>
@@ -87,16 +87,16 @@ export default function HelpFAQ() {
                 <h3 className="text-lg font-semibold text-foreground mb-2">What information is included for each product?</h3>
                 <p className="text-foreground/90 leading-relaxed">
                   Each product page displays detailed information including fabric/material type, weave style, dimensions, 
-                  care instructions, pricing with GST details, and information about the artisan who crafted it. Product 
+                  care instructions, pricing, and information about the artisan who crafted it. Product 
                   images show multiple angles to give you a comprehensive view.
                 </p>
               </div>
 
               <div className="bg-muted/30 p-5 rounded-lg">
-                <h3 className="text-lg font-semibold text-foreground mb-2">Are the prices inclusive of GST?</h3>
+                <h3 className="text-lg font-semibold text-foreground mb-2">How is pricing displayed?</h3>
                 <p className="text-foreground/90 leading-relaxed">
-                  Yes, all prices displayed on our catalog are inclusive of GST. We provide transparent pricing with 
-                  a breakdown showing the base price and GST amount. GST invoices are available for all purchases.
+                  All prices displayed on our catalog are the final prices. We provide transparent pricing 
+                  so you know exactly what to expect.
                 </p>
               </div>
             </div>
@@ -153,7 +153,7 @@ export default function HelpFAQ() {
                 products, or inquiries about purchases.
               </p>
               <div className="space-y-2">
-                <p className="text-foreground/90"><strong>Email:</strong> hello@sreem.com</p>
+                <p className="text-foreground/90"><strong>Email:</strong> sreemcollectionsindia@gmail.com</p>
                 <p className="text-foreground/90 text-sm italic mt-3">We typically respond to inquiries within 24 hours</p>
               </div>
             </div>
